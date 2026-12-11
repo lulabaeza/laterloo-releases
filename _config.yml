@@ -1,0 +1,9 @@
+# GitHub Pages (Jekyll) settings for laterloo.tvodev.com.
+# Source of truth: website/ in the app repo; copied to lulabaeza/laterloo-releases.
+title: Laterloo
+description: To-dos and links for later.
+url: https://laterloo.tvodev.com
+defaults:
+  - scope: { path: "" }
+    values: { layout: default }
+exclude: [README.md]

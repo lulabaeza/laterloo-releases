@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | default: site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <link rel="icon" href="/assets/icon.png">
+  <style>
+    :root { --red: #C41E3A; --text: #1d1d1f; --muted: #6e6e73; --bg: #fafafa; --card: #fff; --line: #e5e5ea; }
+    @media (prefers-color-scheme: dark) {
+      :root { --text: #f5f5f7; --muted: #a1a1a6; --bg: #111; --card: #1c1c1e; --line: #2c2c2e; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--text); background: var(--bg); }
+    main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+    header { display: flex; align-items: center; gap: 12px; margin-bottom: 24px; }
+    header img { width: 40px; height: 40px; border-radius: 10px; }
+    header a { color: inherit; text-decoration: none; font-weight: 600; font-size: 20px; }
+    a { color: var(--red); }
+    h1 { font-size: 32px; line-height: 1.2; margin: 8px 0 12px; }
+    h2 { font-size: 21px; margin-top: 32px; }
+    table { border-collapse: collapse; width: 100%; font-size: 15px; }
+    th, td { text-align: left; padding: 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    .cards { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); margin: 24px 0; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
+    .card h3 { margin: 0 0 6px; font-size: 18px; }
+    .card p { margin: 0 0 14px; color: var(--muted); font-size: 15px; }
+    .button { display: inline-block; background: var(--red); color: #fff; text-decoration: none; padding: 10px 16px; border-radius: 10px; font-weight: 600; }
+    .muted { color: var(--muted); font-size: 15px; }
+    footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
+    footer a { color: inherit; }
+  </style>
+</head>
+<body>
+  <main>
+    <header><img src="/assets/icon.png" alt=""><a href="/">Laterloo</a></header>
+    {{ content }}
+    <footer>
+      Laterloo by Thomas van Oenen ·
+      <a href="/privacy/">Privacy</a> ·
+      <a href="/delete-account/">Delete your account</a> ·
+      <a href="mailto:thomas@tvodev.com">thomas@tvodev.com</a>
+    </footer>
+  </main>
+</body>
+</html>
